@@ -1,0 +1,14 @@
+/* Sayfanın arkaplan rengi */
+body {
+  background-color: #eef2f7;
+}
+
+/* Kartı ortada sıkısık tutar */
+.container {
+  max-width: 600px;
+}
+
+/* Kartın köşelerini yuvarlaklastırma */
+.card {
+  border-radius: 16px;
+}
